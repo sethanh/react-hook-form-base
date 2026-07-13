@@ -1,8 +1,8 @@
 {
   "name": "react-hook-form-base",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "repository": "https://github.com/sethanh/react-hook-form-base",
-  "author": "seeasysalon <sent@easysalon.vn>",
+  "author": "sent <thanhse1998@gmail.com>",
   "license": "MIT",
   "description": "Reusable React Hook Form components",
   "main": "./dist/index.js",

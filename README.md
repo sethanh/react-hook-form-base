@@ -59,11 +59,11 @@ interface LoginForm {
 
 export default function LoginPage() {
   return (
-    <FormBase<LoginForm>
+    <FormBase
       defaultValues={{
         email: "",
         password: "",
-      }}
+      } as LoginForm}
       onSubmit={(values) => {
         console.log(values);
       }}
@@ -236,12 +236,12 @@ interface UserForm {
   age: number;
 }
 
-<FormBase<UserForm>
+<FormBase
   defaultValues={{
     firstName: "",
     lastName: "",
     age: 18,
-  }}
+  } as UserForm}
   onSubmit={(values) => {
     console.log(values.age);
   }}
@@ -375,11 +375,11 @@ type LoginForm = {
 
 export default function LoginScreen() {
   return (
-    <FormBase<LoginForm>
+    <FormBase
       defaultValues={{
         email: "",
         password: "",
-      }}
+      } as LoginForm}
       onSubmit={(values) => {
         console.log(values);
       }}
